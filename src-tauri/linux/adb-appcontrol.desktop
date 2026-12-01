@@ -1,0 +1,14 @@
+[Desktop Entry]
+Categories={{categories}}
+Comment={{comment}}
+Exec={{exec}}
+Icon={{icon}}
+Name={{name}}
+Name[ar]=ADB Control Desktop
+GenericName=ADB App Manager
+GenericName[ar]=مدير تطبيقات أندرويد
+Keywords=adb;android;phone;tablet;tv;appcontrol;debloat;apk;
+Keywords[ar]=adb;أندرويد;هاتف;تلفاز;تطبيقات;حزم;
+StartupWMClass={{exec}}
+Terminal=false
+Type=Application

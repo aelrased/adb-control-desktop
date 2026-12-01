@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>com.adbappcontrol.desktop</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>ADB Control Desktop</name>
+  <summary>Manage Android devices over ADB</summary>
+  <summary xml:lang="ar">إدارة أجهزة أندرويد عبر ADB</summary>
+  <description>
+    <p>
+      Open-source ADB AppControl alternative: app management, deep uninstall and
+      restore, debloat lists, APK install and extraction, screenshots, logcat,
+      RAM monitoring, a process manager and an Arabic/English interface.
+    </p>
+    <p xml:lang="ar">
+      بديل مفتوح المصدر لبرنامج ADB AppControl: إدارة التطبيقات، الحذف العميق
+      والاستعادة، قوائم إزالة الحشو، تثبيت واستخراج APK، لقطات الشاشة، Logcat،
+      مراقبة الذاكرة، مدير العمليات، وواجهة عربية/إنجليزية.
+    </p>
+  </description>
+  <launchable type="desktop-id">ADB Control Desktop.desktop</launchable>
+  <icon type="stock">adb-appcontrol</icon>
+  <url type="homepage">https://github.com/aelrased/adb-control-desktop</url>
+  <url type="bugtracker">https://github.com/aelrased/adb-control-desktop/issues</url>
+  <developer id="com.adbappcontrol">
+    <name>ADB Control Desktop contributors</name>
+  </developer>
+  <categories>
+    <category>Utility</category>
+  </categories>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="0.1.3" date="2026-11-30"/>
+  </releases>
+</component>
